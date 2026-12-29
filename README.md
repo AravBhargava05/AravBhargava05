@@ -1,10 +1,10 @@
-## I build hardware for people and robots.
+<a href="https://aravsportfolio.com/"><img src="assets/profile-header.svg" alt="Arav Bhargava | Hardware for people and robots." width="100%"></a>
 
 I study electrical engineering and computer science at Harvard, where I work in the [Computational Robotics Lab](https://computationalrobotics.seas.harvard.edu/). I previously worked on robotic hands and tactile sensing at [1X](https://aravsportfolio.com/?project=robotic-hands-and-tactile-sensing) and founded [The Mobilis Project](https://themobilisproject.com/).
 
 I don’t post much on GitHub. **[My portfolio](https://aravsportfolio.com/)** is the best place to see what I’m building.
 
-[Résumé](https://aravsportfolio.com/arav-bhargava-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/arav-bhargava/) · [Email](mailto:abhargava@college.harvard.edu)
+[Resume](https://aravsportfolio.com/arav-bhargava-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/arav-bhargava/) · [Email](mailto:abhargava@college.harvard.edu)
 
 <table>
 <tr>
