@@ -19,8 +19,8 @@ I built a 95 cm biped with fixed ankles. It stayed upright in all 360 MuJoCo tri
 I stitched a sensor onto each fingertip and built a wrist-mounted readout that samples all five at 100 Hz. It picks up changes in grip even when my fingers barely move.</td>
 </tr>
 <tr>
-<td width="24%"><a href="https://aravsportfolio.com/?project=th05-tendon-hand"><img src="assets/th05.webp" width="100%" alt="Exploded CAD view of the TH05 forearm, wrist and hand"></a></td>
-<td><strong><a href="https://aravsportfolio.com/?project=th05-tendon-hand">TH05</a> · 22-DOF hand design</strong><br>
+<td width="24%"><a href="https://aravsportfolio.com/?project=th05-tendon-hand"><img src="assets/th05.webp" width="100%" alt="Exploded CAD view of the tendon-driven hand, wrist and forearm"></a></td>
+<td><strong><a href="https://aravsportfolio.com/?project=th05-tendon-hand">22-DOF tendon-driven hand</a> · CAD prototype</strong><br>
 I routed 44 tendons through a fixed wrist in CAD. Each of the 22 reels pulls one tendon in while letting its partner out.<br>
 <a href="https://aravsportfolio.com/projects/th05/TH05-Routing.html">Trace a tendon pair</a> · <a href="https://aravsportfolio.com/projects/th05/TH05-Coupling.csv">Coupling matrix (CSV)</a></td>
 </tr>
