@@ -1,8 +1,10 @@
-<a href="https://aravsportfolio.com"><img src="assets/header.svg" alt="Arav Bhargava. Hardware for people and robots. Sketch of a finger on my TH05 hand." width="100%"></a>
+## I build hardware for people and robots.
 
 I study electrical engineering and computer science at Harvard, where I work in the [Computational Robotics Lab](https://computationalrobotics.seas.harvard.edu/). I previously worked on robotic hands and tactile sensing at [1X](https://aravsportfolio.com/?project=robotic-hands-and-tactile-sensing) and founded [The Mobilis Project](https://themobilisproject.com/).
 
-**[Portfolio](https://aravsportfolio.com/)** · [Résumé](https://aravsportfolio.com/arav-bhargava-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/arav-bhargava/) · [Email](mailto:abhargava@college.harvard.edu)
+I don’t post much on GitHub. **[My portfolio](https://aravsportfolio.com/)** is the best place to see what I’m building.
+
+[Résumé](https://aravsportfolio.com/arav-bhargava-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/arav-bhargava/) · [Email](mailto:abhargava@college.harvard.edu)
 
 <table>
 <tr>
@@ -19,7 +21,7 @@ I stitched a sensor onto each fingertip and built a wrist-mounted readout that s
 <tr>
 <td width="24%"><a href="https://aravsportfolio.com/?project=th05-tendon-hand"><img src="assets/th05.webp" width="100%" alt="Exploded CAD view of the TH05 forearm, wrist and hand"></a></td>
 <td><strong><a href="https://aravsportfolio.com/?project=th05-tendon-hand">TH05</a> · 22-DOF hand design</strong><br>
-I routed 44 tendons through a fixed wrist in CAD. The sketch above shows how one finger curls as three joints bend.<br>
+I routed 44 tendons through a fixed wrist in CAD. Each of the 22 reels pulls one tendon in while letting its partner out.<br>
 <a href="https://aravsportfolio.com/projects/th05/TH05-Routing.html">Trace a tendon pair</a> · <a href="https://aravsportfolio.com/projects/th05/TH05-Coupling.csv">Coupling matrix (CSV)</a></td>
 </tr>
 <tr>
