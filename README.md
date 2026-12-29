@@ -1,28 +1,31 @@
-<a href="https://aravsportfolio.com"><img src="assets/header.svg" alt="Arav Bhargava — Hardware for people and robots." width="100%"></a>
+<a href="https://aravsportfolio.com"><img src="assets/header.svg" alt="Arav Bhargava. Hardware for people and robots. Sketch of a finger on my TH05 hand." width="100%"></a>
 
-**EECS @ Harvard · Previously 1X Labs · Founder, [The Mobilis Project](https://themobilisproject.com)**
+I study electrical engineering and computer science at Harvard, where I work in the [Computational Robotics Lab](https://computationalrobotics.seas.harvard.edu/). I previously worked on robotic hands and tactile sensing at [1X](https://aravsportfolio.com/?project=robotic-hands-and-tactile-sensing) and founded [The Mobilis Project](https://themobilisproject.com/).
 
-I build prosthetic interfaces, tactile sensors, and robots—across CAD, electronics, and software.
-
-**I don’t post much on GitHub. [My portfolio is the best place to see what I’m building ↗](https://aravsportfolio.com)**
+**[Portfolio](https://aravsportfolio.com/)** · [Résumé](https://aravsportfolio.com/arav-bhargava-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/arav-bhargava/) · [Email](mailto:abhargava@college.harvard.edu)
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://themobilisproject.com"><img src="assets/mobilis.png" alt="Mobilis prosthetic prototypes" width="100%"></a>
-<br><br>
-<strong>Mobilis · Adjustable prosthetic socket</strong><br>
-Patented. Built through 300 design iterations. Tested with 10 amputees.<br><br>
-<a href="https://themobilisproject.com">The project ↗</a> · <a href="https://patentsgazette.uspto.gov/week10/OG/html/1532-2/US12245957-20250311.html">US 12,245,957 ↗</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://aravsportfolio.com/?project=10-dof-robotic-hand"><img src="assets/robot-hand.png" alt="Two CAD views of my five-finger, 10-DOF robotic hand" width="100%"></a>
-<br><br>
-<strong>10-DOF robotic hand · CAD prototype</strong><br>
-Five fingers, ten servos, and an opposing thumb. Adapted from Pollen Robotics’ AmazingHand.<br><br>
-<a href="https://aravsportfolio.com/?project=10-dof-robotic-hand">Explore the design ↗</a>
-</td>
+<td width="24%"><a href="https://aravsportfolio.com/?project=kova-01-biped-locomotion"><img src="assets/kova-training.jpg" width="100%" alt="A batch of 48 simulated KOVA-01 robots in MuJoCo"></a></td>
+<td><strong><a href="https://aravsportfolio.com/?project=bipedal-robot">KOVA-01</a> · Bipedal robot</strong><br>
+I built a 95 cm biped with fixed ankles. It stayed upright in all 360 MuJoCo trials. I counted alternating steps to check whether it actually walked. It passed 357 trials.<br>
+<a href="https://aravsportfolio.com/?project=kova-01-biped-locomotion">Walking study</a> · <a href="https://aravsportfolio.com/media/kova-01/sideways-trials.json">Sidestep data (JSON)</a></td>
+</tr>
+<tr>
+<td width="24%"><a href="https://aravsportfolio.com/?project=tactile-sensing-rig"><img src="assets/tactile-rig.webp" width="100%" alt="Fabric sensors on my fingertips as I grip a pair of snips"></a></td>
+<td><strong><a href="https://aravsportfolio.com/?project=tactile-sensing-rig">Five-finger tactile sensing</a></strong><br>
+I stitched a sensor onto each fingertip and built a wrist-mounted readout that samples all five at 100 Hz. It picks up changes in grip even when my fingers barely move.</td>
+</tr>
+<tr>
+<td width="24%"><a href="https://aravsportfolio.com/?project=th05-tendon-hand"><img src="assets/th05.webp" width="100%" alt="Exploded CAD view of the TH05 forearm, wrist and hand"></a></td>
+<td><strong><a href="https://aravsportfolio.com/?project=th05-tendon-hand">TH05</a> · 22-DOF hand design</strong><br>
+I routed 44 tendons through a fixed wrist in CAD. The sketch above shows how one finger curls as three joints bend.<br>
+<a href="https://aravsportfolio.com/projects/th05/TH05-Routing.html">Trace a tendon pair</a> · <a href="https://aravsportfolio.com/projects/th05/TH05-Coupling.csv">Coupling matrix (CSV)</a></td>
+</tr>
+<tr>
+<td width="24%"><a href="https://themobilisproject.com/"><img src="assets/mobilis.png" width="100%" alt="Red, blue and black Mobilis prosthetic prototypes"></a></td>
+<td><strong><a href="https://themobilisproject.com/">Mobilis</a> · Adjustable prosthetic socket</strong><br>
+I went through 300+ iterations of a socket that adjusts in length and circumference. It costs under $40 to make and was tested with 10 amputees.<br>
+<a href="https://patentsgazette.uspto.gov/week10/OG/html/1532-2/US12245957-20250311.html">US Patent 12,245,957</a></td>
 </tr>
 </table>
-
-[Portfolio](https://aravsportfolio.com) · [LinkedIn](https://www.linkedin.com/in/arav-bhargava/) · [Email](mailto:abhargava@college.harvard.edu)

@@ -1,20 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
-  <title id="title">Arav Bhargava — Hardware for people and robots.</title>
-  <desc id="desc">A cream-on-black typographic banner. Mechanisms, sensing, control.</desc>
-  <rect width="1200" height="330" fill="#181914"/>
-  <path d="M46 60H1154M46 282H1154M870 84V257" stroke="#424237" fill="none"/>
-  <g fill="#eee8da" font-family="Arial, Helvetica, sans-serif">
-    <text x="46" y="40" font-size="14" letter-spacing="3">ARAV BHARGAVA</text>
-    <g font-size="65" font-weight="700" letter-spacing="-2">
-      <text x="43" y="153">HARDWARE FOR</text>
-      <text x="43" y="224">PEOPLE &amp; ROBOTS.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-labelledby="title description">
+  <title id="title">Arav Bhargava | Hardware for people and robots</title>
+  <desc id="description">A planar sketch of the TH05 middle finger curling. The 43, 28 and 23 mm links flex by 54, 65 and 41 degrees from the straight pose. The intermediate poses interpolate those angles.</desc>
+  <defs><pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#36393d"/></pattern></defs>
+  <rect width="1200" height="290" rx="14" fill="#0c0e11"/>
+  <rect x="685" y="18" width="476" height="250" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="52" y="143" font-size="81" font-weight="700" letter-spacing="-4" fill="#f2f3f5">Arav Bhargava</text>
+    <text x="56" y="201" font-size="34" letter-spacing="-0.9" fill="#c2c6cc">Hardware for people and robots.</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="847.99,190.27 848.89,189.01 849.81,187.76 850.75,186.52 851.71,185.3 852.69,184.09 853.68,182.9 854.7,181.73 855.73,180.57 856.79,179.42 857.86,178.3 858.95,177.19 860.05,176.1 861.17,175.02 862.31,173.97 863.47,172.93 864.64,171.91 865.83,170.91 867.03,169.92 868.25,168.96 869.48,168.01 870.73,167.09 871.99,166.18 873.27,165.3 874.56,164.43 875.86,163.59 877.18,162.76 878.51,161.96 879.85,161.18 881.2,160.42 882.57,159.68 883.95,158.96 885.34,158.26 886.73,157.59 888.14,156.93 889.56,156.3 890.99,155.69 892.43,155.11 893.88,154.55 895.34,154.01 896.8,153.49 898.27,152.99 899.75,152.52 901.24,152.08 902.74,151.65 904.24,151.25 905.74,150.87 907.26,150.52 908.78,150.19 910.3,149.88 911.83,149.6 913.36,149.34 914.89,149.11 916.43,148.9 917.98,148.72 919.52,148.56 921.07,148.42 922.62,148.31 924.17,148.22 925.72,148.15 927.27,148.12" stroke="#6a707a" stroke-dasharray="1 6" stroke-width="1.3"/>
+    <polyline points="795.23,153.33 797.44,150.27 799.74,147.26 802.11,144.31 804.56,141.43 807.08,138.62 809.68,135.88 812.35,133.21 815.09,130.61 817.9,128.09 820.77,125.65 823.7,123.29 826.69,121.01 829.74,118.82 832.84,116.71 836,114.68 839.2,112.75 842.45,110.9 845.74,109.14 849.08,107.48 852.45,105.91 855.86,104.43 859.3,103.05 862.77,101.76 866.26,100.57 869.78,99.48 873.32,98.48 876.88,97.58 880.45,96.78 884.03,96.08 887.62,95.48 891.22,94.97 894.82,94.56 898.42,94.25 902.01,94.04 905.6,93.93 909.18,93.91 912.74,94 916.29,94.17 919.83,94.44 923.34,94.81 926.82,95.27 930.29,95.82 933.72,96.46 937.12,97.2 940.48,98.02 943.81,98.93 947.1,99.92 950.34,101 953.54,102.16 956.7,103.41 959.8,104.73 962.85,106.13 965.85,107.61 968.79,109.16 971.68,110.78 974.5,112.47 977.26,114.23 979.96,116.05 982.59,117.94 985.16,119.88" stroke="#6a707a" stroke-dasharray="1 6" stroke-width="1.3"/>
+    <polyline points="751.9,122.99 755.57,117.94 759.41,113.02 763.42,108.23 767.59,103.59 771.91,99.1 776.39,94.77 781.01,90.59 785.76,86.59 790.65,82.75 795.66,79.09 800.78,75.61 806.02,72.32 811.36,69.21 816.79,66.3 822.3,63.58 827.9,61.07 833.57,58.75 839.3,56.64 845.08,54.73 850.91,53.03 856.78,51.54 862.68,50.26 868.6,49.18 874.54,48.32 880.48,47.67 886.42,47.23 892.34,46.99 898.25,46.97 904.13,47.15 909.98,47.53 915.78,48.12 921.53,48.9 927.23,49.89 932.85,51.07 938.41,52.44 943.88,53.99 949.27,55.73 954.56,57.65 959.75,59.74 964.83,62 969.8,64.42 974.65,67.01 979.38,69.75 983.97,72.63 988.43,75.66 992.74,78.83 996.91,82.12 1000.93,85.54 1004.8,89.07 1008.5,92.71 1012.05,96.45 1015.43,100.3 1018.64,104.22 1021.68,108.23 1024.55,112.32 1027.25,116.47 1029.77,120.67 1032.11,124.93 1034.27,129.24 1036.25,133.58" stroke="#ffb477" stroke-dasharray="2 7" stroke-width="2.3"/>
+    <g opacity="0.4">
+      <polyline points="929,247 847.99,190.27 795.23,153.33 751.9,122.99" stroke="#858d97" stroke-width="2.6"/>
+      <circle cx="929" cy="247" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="847.99" cy="190.27" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="795.23" cy="153.33" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="751.9" cy="122.99" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+    </g>
+    <g opacity="0.45">
+      <polyline points="929,247 856.33,179.91 816.69,129.16 788.54,84.37" stroke="#858d97" stroke-width="2.6"/>
+      <circle cx="929" cy="247" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="856.33" cy="179.91" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="816.69" cy="129.16" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="788.54" cy="84.37" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+    </g>
+    <g opacity="0.49">
+      <polyline points="929,247 866,170.76 842.92,110.64 834.38,58.44" stroke="#858d97" stroke-width="2.6"/>
+      <circle cx="929" cy="247" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="866" cy="170.76" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="842.92" cy="110.64" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="834.38" cy="58.44" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+    </g>
+    <g opacity="0.54">
+      <polyline points="929,247 876.8,163 872.31,98.75 884.72,47.33" stroke="#858d97" stroke-width="2.6"/>
+      <circle cx="929" cy="247" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="876.8" cy="163" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="872.31" cy="98.75" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="884.72" cy="47.33" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+    </g>
+    <g opacity="0.58">
+      <polyline points="929,247 888.55,156.75 903.04,94 934.45,51.44" stroke="#858d97" stroke-width="2.6"/>
+      <circle cx="929" cy="247" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="888.55" cy="156.75" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="903.04" cy="94" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="934.45" cy="51.44" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+    </g>
+    <g opacity="0.63">
+      <polyline points="929,247 901.03,152.14 933.23,96.37 978.71,69.35" stroke="#858d97" stroke-width="2.6"/>
+      <circle cx="929" cy="247" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="901.03" cy="152.14" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="933.23" cy="96.37" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="978.71" cy="69.35" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+    </g>
+    <g opacity="0.67">
+      <polyline points="929,247 914.02,149.24 961.12,105.32 1013.52,98.09" stroke="#858d97" stroke-width="2.6"/>
+      <circle cx="929" cy="247" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="914.02" cy="149.24" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="961.12" cy="105.32" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+      <circle cx="1013.52" cy="98.09" r="4.2" fill="#0c0e11" stroke="#858d97" stroke-width="1.8"/>
+    </g>
+    <g opacity="1">
+      <polyline points="929,247 927.27,148.12 985.16,119.88 1036.25,133.58" stroke="#f2f3f5" stroke-width="15"/>
+      <polyline points="929,247 927.27,148.12 985.16,119.88 1036.25,133.58" stroke="#171a1e" stroke-width="8"/>
+      <circle cx="929" cy="247" r="10" fill="#0c0e11" stroke="#f2f3f5" stroke-width="3"/>
+      <circle cx="929" cy="247" r="3.3" fill="#ffb477"/>
+      <circle cx="927.27" cy="148.12" r="10" fill="#0c0e11" stroke="#f2f3f5" stroke-width="3"/>
+      <circle cx="927.27" cy="148.12" r="3.3" fill="#ffb477"/>
+      <circle cx="985.16" cy="119.88" r="10" fill="#0c0e11" stroke="#f2f3f5" stroke-width="3"/>
+      <circle cx="985.16" cy="119.88" r="3.3" fill="#ffb477"/>
+      <circle cx="1036.25" cy="133.58" r="7" fill="#ffb477" stroke="#ffb477" stroke-width="3"/>
     </g>
   </g>
-  <g font-family="monospace" font-size="14" fill="#bdb9ab" letter-spacing="1">
-    <text x="906" y="130">01 / MECHANISMS</text>
-    <text x="906" y="178">02 / SENSING</text>
-    <text x="906" y="226">03 / CONTROL</text>
-    <text x="46" y="310">ENGINEER · INVENTOR · BUILDER</text>
-    <text x="1154" y="310" text-anchor="end">ARAVSPORTFOLIO.COM ↗</text>
-  </g>
+  <text x="1146" y="253" text-anchor="end" font-family="monospace" font-size="17" letter-spacing="2" fill="#ffb477">TH05</text>
 </svg>
